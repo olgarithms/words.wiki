@@ -3,3 +3,4 @@ Welcome to the words wiki!
 * clump
 * fluff
 * froth
+* scalding
