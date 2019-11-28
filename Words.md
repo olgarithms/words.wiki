@@ -4,3 +4,4 @@ Welcome to the words wiki!
 * fluff
 * froth
 * scalding
+* bashed
