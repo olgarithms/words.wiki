@@ -5,3 +5,4 @@ Welcome to the words wiki!
 * froth
 * scalding
 * bashed
+* jumbled
