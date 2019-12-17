@@ -6,3 +6,4 @@ Welcome to the words wiki!
 * scalding
 * bashed
 * jumbled
+* slime
