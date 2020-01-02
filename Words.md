@@ -7,3 +7,4 @@ Welcome to the words wiki!
 * bashed
 * jumbled
 * slime
+* gobsmacked
