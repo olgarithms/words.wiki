@@ -8,3 +8,4 @@ Welcome to the words wiki!
 * jumbled
 * slime
 * gobsmacked
+* slurp
