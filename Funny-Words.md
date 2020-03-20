@@ -9,3 +9,4 @@ Welcome to the words wiki!
 * slime
 * gobsmacked
 * slurp
+* clench
