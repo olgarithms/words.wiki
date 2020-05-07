@@ -10,3 +10,4 @@ Welcome to the words wiki!
 * gobsmacked
 * slurp
 * clench
+* obfuscate
