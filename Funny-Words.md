@@ -11,3 +11,4 @@ Welcome to the words wiki!
 * slurp
 * clench
 * obfuscate
+* rigmarole
