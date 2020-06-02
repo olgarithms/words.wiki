@@ -12,3 +12,4 @@ Welcome to the words wiki!
 * clench
 * obfuscate
 * rigmarole
+* winkled
