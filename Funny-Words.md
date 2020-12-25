@@ -13,3 +13,4 @@ Welcome to the words wiki!
 * obfuscate
 * rigmarole
 * winkled
+* skedaddle
