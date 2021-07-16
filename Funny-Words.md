@@ -14,3 +14,4 @@ Welcome to the words wiki!
 * rigmarole
 * winkled
 * skedaddle
+* clod
