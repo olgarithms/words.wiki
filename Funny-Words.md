@@ -15,3 +15,4 @@ Welcome to the words wiki!
 * winkled
 * skedaddle
 * clod
+* flabbergasted
